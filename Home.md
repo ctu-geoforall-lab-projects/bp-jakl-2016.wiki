@@ -8,10 +8,10 @@ Pro hledání dle přibližného _názvu_ slouží `--alike `
 program najde záznamy jejichž název obsahuje vloženou frázi a vypíše jejich seznam  
 
 dále jsou volitelné  
-souřadnicový systém `--crs ` je na výběr S-JTSK (5514) nebo WGS 84 (4326) jsou možné i ESPG kody (předdefinován S-JTSK)  
-formát souborů `--format ` definuje formát souboru (na výběr shp, dxf, ..) (předdefinován shp)  
-výstupní soubor `--outdir `  je předdefinován na /data/
+* souřadnicový systém `--crs ` je na výběr S-JTSK (5514) nebo WGS 84 (4326) jsou možné i ESPG kody (předdefinován S-JTSK)  
+* formát souborů `--format ` definuje formát souboru (na výběr shp, dxf, ..) (předdefinován shp)  
+* výstupní soubor `--outdir `  je předdefinován na /data/
 
-při pridání `--d ` program soubory stáhne do předdefinované složky `/data/`  
-a následně zazipované soubory rozbalí do složky se stejným jménem jako archiv  
+Pro stažení souborů slouží `--d `  
+Program soubory stáhne do předdefinované složky `/data/` a následně zazipované soubory rozbalí do složky se stejným jménem jako archiv  
 př.: `/HM_Ekola_den_p_shp.zip`  rozbalí do `/HM_Ekola_den_p_shp/...`
