@@ -5,8 +5,7 @@ Program při spuštění vypíše seznam titulů dostupných dat z IPR
 ` $ iprdownloader.py` 
  
 Pro hledání dle přibližného _názvu_ slouží `--alike `  
-program najde záznamy jejichž název obsahuje vloženou frázi  
-ale již nevypíše seznaznam _názvů_ ale přímo `http://..` adresy na odpovídající soubor(y).
+program najde záznamy jejichž název obsahuje vloženou frázi a vypíše jejich seznam  
 
 dále jsou volitelné  
 souřadnicový systém `--crs ` je na výběr S-JTSK (5514) nebo WGS 84 (4326) jsou možné i ESPG kody (předdefinován S-JTSK)  
