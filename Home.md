@@ -16,5 +16,7 @@ dále jsou volitelné
 Pro stažení souborů slouží `--d `  
 Program soubory stáhne do předdefinované složky `/data/` a následně zazipované soubory rozbalí do složky se stejným jménem jako archiv  
 př.: `/HM_Ekola_den_p_shp.zip`  rozbalí do `/HM_Ekola_den_p_shp/...`  
-Je nutné dávat pozor, protože soubory v obou zobrazení mají stejný název.   
-Tudíž při každém dalším stažení stejného souboru ale v jiném zobrazení dojde k přepsání toho stávajícícho!
+   Je nutné dávat pozor, protože soubory v obou zobrazení mají stejný název.   
+   Tudíž při každém dalším stažení stejného souboru ale v jiném zobrazení dojde k přepsání toho stávajícícho!   
+   
+nakonec stažené soubory importuje do databáze PostgreSQL (na server geo102.fsv.cvut.cz)
