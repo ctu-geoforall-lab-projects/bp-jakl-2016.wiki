@@ -2,12 +2,12 @@
 
 Slouží pro automatické stahování ze serveru IPR.  
 Program při spuštění vypíše seznam názvů dostupných dat z IPR  
-**`$ iprdownloader.py` **
+  `$ iprdownloader.py`  
  
 Pro hledání dle přibližného _názvu_ slouží `--alike `  
 program najde záznamy jejichž název obsahuje vloženou frázi a vypíše jejich seznam  
 příklad:  
-**  `$ iprdownloader.py --alike 'park' `  **
+  `$ iprdownloader.py --alike 'park' `  
 vypíše  
   `Přírodní parky`  
   `Záchytná parkoviště P+R`  
@@ -23,7 +23,7 @@ Pro stažení souborů slouží `--download `
  
 příklad pro stažení záplavových území **Q100** v souřadnicovém systému **WGS 84** ve formátu **shp** a do složky `/zaplavy/`
   
-**`$ iprdownloader.py --alike Q100 --crs 'WGS 84' --format shp --outdir zaplavy --download `  **
+  `$ iprdownloader.py --alike Q100 --crs 'WGS 84' --format shp --outdir zaplavy --download `  
   
 Skript soubory stáhne do zadané složky `/zaplavy/` 
 
@@ -45,7 +45,7 @@ chceme stáhnout a importovat datový soubor **Pěší trasy**
 do databáze `gis_osm_bp` na adresu serveru `geo102.fsv.cvut.cz`  
 (v souřadicovém systému S-JTSK a ve formátu .shp)  
 
-**`$ iprdownloader.py --alike 'Pěší trasy'  --dbhost 'geo102.fsv.cvut.cz' --dbname 'pgis_osm_bp'  `**
+  `$ iprdownloader.py --alike 'Pěší trasy'  --dbhost 'geo102.fsv.cvut.cz' --dbname 'pgis_osm_bp'`  
   
 Nalezené soubory jež názvem odpovídají zadání se vypíšou do terminálu a stáhnou se do (před)definované složky.  
 Následně zazipované soubory rozbalí do složky se stejným jménem jako archiv.  
