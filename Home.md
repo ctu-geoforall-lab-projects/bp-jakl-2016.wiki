@@ -17,12 +17,12 @@ dále jsou volitelné
 * **souřadnicový systém** `--crs ` je na výběr S-JTSK (5514) nebo WGS 84 (4326) jsou možné i ESPG kody (předdefinován S-JTSK)  
 * **formát souborů** `--format ` definuje formát souboru (na výběr shp, dxf, ..) (předdefinován shp)  
                        pro stahování rasterových souborů (v zip) je nutné změnit formát na jpeg nebo tiff
-* **výstupní soubor** `--outdir `  je předdefinován na /data/
+* **výstupní složka** `--outdir `  je předdefinován na /data/
   
 Pro stažení souborů stačí přidat `--download `  
  
 příklad:  
-Pro stažení záplavových území **Q100** v souřadnicovém systému **WGS 84** ve formátu **shp** a do složky `/zaplavy/`
+Pro stažení záplavových území _Q100_ v souřadnicovém systému _WGS 84_ ve formátu _shp_ a do složky `/zaplavy/`
   
   `$ iprdownloader.py --alike Q100 --crs 'WGS 84' --format shp --outdir zaplavy --download `  
   
@@ -42,9 +42,9 @@ a popřípadě jeli požadován autorizovaný přístup **jméno** a **heslo**.
 `--dbpass `
   
 příklad:  
-Chceme stáhnout a importovat datový soubor **Pěší trasy**  
+Chceme stáhnout a importovat datový soubor _Pěší trasy_  
 do databáze `gis_osm_bp` na adresu serveru `geo102.fsv.cvut.cz`  
-(v souřadicovém systému S-JTSK a ve formátu .shp)  
+(v souřadicovém systému _S-JTSK_ a ve formátu _shp_)  
 
   `$ iprdownloader.py --alike 'Pěší trasy'  --dbhost 'geo102.fsv.cvut.cz' --dbname 'pgis_osm_bp'`  
   
