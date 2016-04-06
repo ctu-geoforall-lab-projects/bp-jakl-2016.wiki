@@ -48,7 +48,7 @@ do databáze `gis_osm_bp` na adresu serveru `geo102.fsv.cvut.cz`
 
   `$ iprdownloader.py --alike 'Pěší trasy'  --dbhost 'geo102.fsv.cvut.cz' --dbname 'pgis_osm_bp'`  
   
-Nalezené soubory jež názvem odpovídají zadání se vypíšou do terminálu a stáhnou se do (před)definované složky.  
+Nalezené soubory, jež názvem odpovídají zadání, se vypíšou do terminálu a stáhnou se do (před)definované složky.  
 Následně zazipované soubory rozbalí do složky se stejným jménem jako archiv.  
 (tj.: obsah archivu `/DOP_PesiTrasy_l_shp.zip`  se rozbalí do složky `/DOP_PesiTrasy_l_shp/`  
   
