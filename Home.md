@@ -4,7 +4,7 @@ Slouží pro automatické stahování ze serveru IPR.
 Program při spuštění vypíše seznam názvů dostupných dat z IPR  
   `$ iprdownloader.py`  
  
-Pro hledání dle přibližného _názvu_ slouží `--alike `  
+Pro hledání dle **přibližného názvu** slouží `--alike `  
 program najde záznamy jejichž název obsahuje vloženou frázi a vypíše jejich seznam  
 příklad:  
   `$ iprdownloader.py --alike 'park' `  
@@ -14,14 +14,15 @@ vypíše
 
 
 dále jsou volitelné  
-* souřadnicový systém `--crs ` je na výběr S-JTSK (5514) nebo WGS 84 (4326) jsou možné i ESPG kody (předdefinován S-JTSK)  
-* formát souborů `--format ` definuje formát souboru (na výběr shp, dxf, ..) (předdefinován shp)  
+* **souřadnicový systém** `--crs ` je na výběr S-JTSK (5514) nebo WGS 84 (4326) jsou možné i ESPG kody (předdefinován S-JTSK)  
+* **formát souborů** `--format ` definuje formát souboru (na výběr shp, dxf, ..) (předdefinován shp)  
                        pro stahování rasterových souborů (v zip) je nutné změnit formát na jpeg nebo tiff
-* výstupní soubor `--outdir `  je předdefinován na /data/
+* **výstupní soubor** `--outdir `  je předdefinován na /data/
   
-Pro stažení souborů slouží `--download `  
+Pro stažení souborů stačí přidat `--download `  
  
-příklad pro stažení záplavových území **Q100** v souřadnicovém systému **WGS 84** ve formátu **shp** a do složky `/zaplavy/`
+příklad:  
+Pro stažení záplavových území **Q100** v souřadnicovém systému **WGS 84** ve formátu **shp** a do složky `/zaplavy/`
   
   `$ iprdownloader.py --alike Q100 --crs 'WGS 84' --format shp --outdir zaplavy --download `  
   
@@ -40,8 +41,8 @@ a popřípadě jeli požadován autorizovaný přístup **jméno** a **heslo**.
 `--dbuser `
 `--dbpass `
   
-_příklad:  _
-chceme stáhnout a importovat datový soubor **Pěší trasy**  
+příklad:  
+Chceme stáhnout a importovat datový soubor **Pěší trasy**  
 do databáze `gis_osm_bp` na adresu serveru `geo102.fsv.cvut.cz`  
 (v souřadicovém systému S-JTSK a ve formátu .shp)  
 
