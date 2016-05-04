@@ -33,23 +33,30 @@ Skript soubory stáhne do zadané složky `/zaplavy/`
 
    
 ***
-Pro import dat do databáze PostgreSQL je nutné přidat jméno **databáze**, **hostname**, **port**,  
+Pro import dat do databáze PostgreSQL je nutné přidat jméno **databáze**, **schéma**, **hostname**, **port**,  
 a popřípadě jeli požadován autorizovaný přístup **jméno** a **heslo**.  
 `--dbname `
+`--dbschema `
 `--dbhost `
-`--dbport`
+`--dbport `
 `--dbuser `
-`--dbpass `
+`--dbpasswd `
   
 příklad:  
 Chceme stáhnout a importovat datový soubor _Pěší trasy_  
-do databáze `gis_osm_bp` na adresu serveru `geo102.fsv.cvut.cz`  
+do databáze `gis_osm_bp` a schematu IPR na adresu serveru `geo102.fsv.cvut.cz`  
 (v souřadicovém systému _S-JTSK_ a ve formátu _shp_)  
 
-  `$ iprdownloader.py --alike 'Pěší trasy'  --dbhost 'geo102.fsv.cvut.cz' --dbname 'pgis_osm_bp'`  
+  `$ iprdownloader.py --alike 'Pěší trasy'  --dbhost 'geo102.fsv.cvut.cz' --dbname 'pgis_osm_bp'` `--dbschema 'IPR'`
   
-Nalezené soubory, jež názvem odpovídají zadání, se vypíšou do terminálu a stáhnou se do (před)definované složky.  
+Nalezené soubory, které názvem odpovídají zadání, se vypíšou do terminálu a stáhnou se do (před)definované složky.  
 Následně zazipované soubory rozbalí do složky se stejným jménem jako archiv.  
 (tj.: obsah archivu `/DOP_PesiTrasy_l_shp.zip`  se rozbalí do složky `/DOP_PesiTrasy_l_shp/`  
   
 Nakonec stažené soubory importuje do databáze PostgreSQL (na server geo102.fsv.cvut.cz)
+
+***
+Pro pouhé importování již stažených a extrahovaných souborů je možné. Stačí přidat přepínač `--import_only`.
+Při tomto nastavení program vynechá stažení dat a extrakci a přejde přímo na import do databáze PostgreSQL.
+Toto nastavení ušetří čas stahování velmi velkých datových souborů (například Budovy 3D)
+! Je ale nezbytně nutné aby data byla jednou předtím stažena a extrahována programem !
